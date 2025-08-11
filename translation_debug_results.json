@@ -1,0 +1,218 @@
+{
+  "availability": {
+    "ollama": {
+      "available": true,
+      "test_result": {
+        "status": "success",
+        "message": "连接成功",
+        "models": [
+          "gemma3:12b",
+          "qwen3:8b"
+        ],
+        "current_model": "gemma3:12b",
+        "fast_model": "qwen3:8b",
+        "gpu_info": {
+          "gpu_detected": false,
+          "running_models": [
+            {
+              "name": "qwen3:8b",
+              "size": 15710225408,
+              "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+            }
+          ],
+          "recommendations": [
+            "确保Ollama使用GPU: 重启Ollama服务",
+            "检查NVIDIA驱动和CUDA是否正确安装",
+            "考虑使用更小的模型如qwen3:8b提高速度"
+          ]
+        }
+      },
+      "error": null
+    },
+    "openai": {
+      "available": false,
+      "test_result": {
+        "status": "error",
+        "message": "API密钥未配置"
+      },
+      "error": null
+    },
+    "google": {
+      "available": false,
+      "test_result": {
+        "status": "error",
+        "message": "连接失败: timed out"
+      },
+      "error": null
+    }
+  },
+  "ollama": {
+    "single_tests": [
+      {
+        "success": true,
+        "error": null,
+        "original": "Hello, world!",
+        "translated": "Hello, world!",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 13,
+        "length_translated": 13
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "This is a test.",
+        "translated": "This is a test.",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 15,
+        "length_translated": 15
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "How are you?",
+        "translated": "How are you?",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 12,
+        "length_translated": 12
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "Good morning.",
+        "translated": "Good morning.",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 13,
+        "length_translated": 13
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "Thank you very much.",
+        "translated": "Thank you very much.",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 20,
+        "length_translated": 20
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "",
+        "translated": "",
+        "is_empty": true,
+        "is_same_as_original": true,
+        "length_original": 0,
+        "length_translated": 0
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "   ",
+        "translated": "",
+        "is_empty": true,
+        "is_same_as_original": false,
+        "length_original": 3,
+        "length_translated": 0
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "A",
+        "translated": "A",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 1,
+        "length_translated": 1
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "This is a very long text that should be translated properly to test the translation system's ability to handle longer content and ensure that it doesn't return empty results.",
+        "translated": "This is a very long text that should be translated properly to test the translation system's ability to handle longer content and ensure that it doesn't return empty results.",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 174,
+        "length_translated": 174
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "🎉 Hello! 👋",
+        "translated": "Hello!",
+        "is_empty": false,
+        "is_same_as_original": false,
+        "length_original": 10,
+        "length_translated": 6
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "Test\nwith\nnewlines",
+        "translated": "Test with newlines",
+        "is_empty": false,
+        "is_same_as_original": false,
+        "length_original": 18,
+        "length_translated": 18
+      },
+      {
+        "success": true,
+        "error": null,
+        "original": "Test with special chars: @#$%^&*()",
+        "translated": "Test with special chars: @#$%^&*()",
+        "is_empty": false,
+        "is_same_as_original": true,
+        "length_original": 34,
+        "length_translated": 34
+      }
+    ],
+    "batch_test": {
+      "success": true,
+      "error": null,
+      "results": [
+        {
+          "index": 0,
+          "original": "Hello, world!",
+          "translated": "Hello, world!",
+          "is_empty": false,
+          "is_same_as_original": true
+        },
+        {
+          "index": 1,
+          "original": "This is a test.",
+          "translated": "This is a test.",
+          "is_empty": false,
+          "is_same_as_original": true
+        },
+        {
+          "index": 2,
+          "original": "How are you?",
+          "translated": "How are you?",
+          "is_empty": false,
+          "is_same_as_original": true
+        },
+        {
+          "index": 3,
+          "original": "Good morning.",
+          "translated": "Good morning.",
+          "is_empty": false,
+          "is_same_as_original": true
+        },
+        {
+          "index": 4,
+          "original": "Thank you very much.",
+          "translated": "Thank you very much.",
+          "is_empty": false,
+          "is_same_as_original": true
+        }
+      ],
+      "total_count": 5,
+      "empty_count": 0,
+      "same_count": 5,
+      "success_count": 0
+    }
+  }
+}
